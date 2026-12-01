@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Style Mirror">
+<defs>
+<linearGradient id="aur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4fa3"/><stop offset=".5" stop-color="#b9a6ff"/><stop offset="1" stop-color="#38e1ff"/></linearGradient>
+<radialGradient id="bgA" cx=".78" cy=".35" r=".9"><stop offset="0" stop-color="#2b1250"/><stop offset=".55" stop-color="#110a2c"/><stop offset="1" stop-color="#070614"/></radialGradient>
+<radialGradient id="bgB" cx=".1" cy=".95" r=".7"><stop offset="0" stop-color="#ff4fa3" stop-opacity=".22"/><stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#070614" stop-opacity=".92"/><stop offset=".42" stop-color="#070614" stop-opacity=".55"/><stop offset=".62" stop-color="#070614" stop-opacity="0"/></linearGradient>
+<filter id="b4" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="b10" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="b24" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="24"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/></filter>
+</defs>
+<rect width="1280" height="640" fill="url(#bgA)"/><rect width="1280" height="640" fill="url(#bgB)"/>
+<defs><clipPath id="sil"><ellipse cx="850" cy="250" rx="108" ry="132"/><path d="M645 585 C645 440 745 395 850 395 C955 395 1055 440 1055 585 Z"/></clipPath><clipPath id="st4"><rect x="904" y="100" width="156" height="500"/></clipPath>
+<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="9" height="9" fill="#f4efe4"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1b1633" stroke-width="2.4"/></pattern>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><rect width="15" height="15" fill="#14102e"/><circle cx="7.5" cy="7.5" r="5.2" fill="#ff4fa3"/></pattern>
+<linearGradient id="therm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".3" stop-color="#ff8a1e"/><stop offset=".65" stop-color="#b8199e"/><stop offset="1" stop-color="#1b1a6e"/></linearGradient>
+<g id="sg"><ellipse cx="850" cy="250" rx="108" ry="132" fill="none" stroke="#38e1ff" stroke-width="2.4"/><ellipse cx="850" cy="250" rx="84" ry="104" fill="none" stroke="#ff4fa3" stroke-width="2.4"/><ellipse cx="850" cy="250" rx="60" ry="76" fill="none" stroke="#38e1ff" stroke-width="2.4"/><ellipse cx="850" cy="250" rx="36" ry="48" fill="none" stroke="#ff4fa3" stroke-width="2.4"/><path d="M645 585 C645 450 750 410 850 410 C950 410 1055 450 1055 585" fill="none" stroke="#38e1ff" stroke-width="2.4"/><path d="M663 585 C663 450 750 420 850 420 C950 420 1037 450 1037 585" fill="none" stroke="#ff4fa3" stroke-width="2.4"/><path d="M681 585 C681 450 750 430 850 430 C950 430 1019 450 1019 585" fill="none" stroke="#38e1ff" stroke-width="2.4"/><path d="M699 585 C699 450 750 440 850 440 C950 440 1001 450 1001 585" fill="none" stroke="#ff4fa3" stroke-width="2.4"/></g></defs>
+<ellipse cx="850" cy="340" rx="300" ry="270" fill="#ff4fa3" opacity=".12" filter="url(#b24)"/>
+<g clip-path="url(#sil)"><rect x="640" y="100" width="156" height="500" fill="url(#hatch)"/><rect x="796" y="100" width="54" height="500" fill="url(#dots)"/><rect x="850" y="100" width="54" height="500" fill="url(#therm)"/><rect x="904" y="100" width="156" height="500" fill="#0a0820"/>
+<g clip-path="url(#st4)"><use href="#sg" filter="url(#b4)" opacity="0.9"/><use href="#sg"/></g></g>
+<path d="M600 124 V90 H634" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/><path d="M1100 124 V90 H1066" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/><path d="M600 566 V600 H634" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/><path d="M1100 566 V600 H1066" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+<rect width="1280" height="640" fill="url(#shade)"/>
+<rect width="1280" height="640" filter="url(#grain)"/>
+<text x="72" y="430" font-family="Syne,'Avenir Next','Segoe UI',Inter,Arial,sans-serif" font-weight="800" font-size="84" letter-spacing="-2" fill="#f1ecff">Style</text><text x="72" y="520" font-family="Syne,'Avenir Next','Segoe UI',Inter,Arial,sans-serif" font-weight="800" font-size="84" letter-spacing="-2" fill="#f1ecff">Mirror</text>
+<text x="74" y="568" font-family="Manrope,'Avenir Next','Segoe UI',Inter,Arial,sans-serif" font-weight="500" font-size="23" fill="#a9a2cc">Your webcam, restyled live.</text>
+<rect x="1" y="1" width="1278" height="638" rx="0" fill="none" stroke="#ffffff14"/>
+</svg>
